@@ -1,5 +1,7 @@
 Welcome to the Homepage-Back-R2 wiki!
 
+문서 이전 진행중입니다!
+
 # ✨ Keeper Homepage Renewal 2
 
 - [Github](https://github.com/KEEPER31337/Homepage-Back-R2)
