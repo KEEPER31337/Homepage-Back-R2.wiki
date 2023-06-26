@@ -14,9 +14,10 @@ Welcome to the Homepage-Back-R2 wiki!
 
 ## ⚙️ 기술 문서
 
-- Java 기초
-- Spring 기초
-- JPA 기초
+- Java
+- Spring
+- Spring Boot
+- JPA
 
 ## 🗣️ 협업
 
