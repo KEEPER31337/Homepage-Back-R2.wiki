@@ -5,11 +5,11 @@ Welcome to the Homepage-Back-R2 wiki!
 # ✨ Keeper Homepage Renewal 2
 
 - [Github](https://github.com/KEEPER31337/Homepage-Back-R2)
+- [초기 환경 설정](https://github.com/KEEPER31337/Homepage-Back-R2/wiki/%EC%B4%88%EA%B8%B0-%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95)
 - 프로젝트 진행 방식
 - 홈페이지 도메인
 - 개발자 가이드
 - 개발 컨벤션
-- [초기 환경 설정](https://github.com/KEEPER31337/Homepage-Back-R2/wiki/%EC%B4%88%EA%B8%B0-%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95)
 - [API 문서](http://13.209.6.87:8081/docs/keeper.html)
 
 ## ⚙️ 기술 문서
