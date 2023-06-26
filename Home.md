@@ -9,7 +9,7 @@ Welcome to the Homepage-Back-R2 wiki!
 - 홈페이지 도메인
 - 개발자 가이드
 - 개발 컨벤션
-- 초기 설정
+- [초기 설정](https://github.com/KEEPER31337/Homepage-Back-R2/wiki/%EC%B4%88%EA%B8%B0-%EC%84%A4%EC%A0%95)
 - [API 문서](http://13.209.6.87:8081/docs/keeper.html)
 
 ## ⚙️ 기술 문서
