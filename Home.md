@@ -2,7 +2,7 @@ Welcome to the Homepage-Back-R2 wiki!
 
 문서 이전 진행중입니다!
 
-# ✨ Keeper Homepage Renewal 2
+# 🌐 Keeper Homepage Renewal 2
 
 - [Github](https://github.com/KEEPER31337/Homepage-Back-R2)
 - [초기 환경 설정](https://github.com/KEEPER31337/Homepage-Back-R2/wiki/%EC%B4%88%EA%B8%B0-%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95)
@@ -12,13 +12,13 @@ Welcome to the Homepage-Back-R2 wiki!
 - 개발 컨벤션
 - [API 문서](http://13.209.6.87:8081/docs/keeper.html)
 
-## ⚙️ 기술 문서
+## 📝 기술 문서
 
 - Java
 - Spring
 - Spring Boot
 - JPA
 
-## 🗣️ 협업
+## 💬 협업
 
 - Slack
