@@ -1,1 +1,1 @@
-[자바 연습 레포](https://github.com/KEEPER31337/Java-Practice)
+[Java 연습 레포](https://github.com/KEEPER31337/Java-Practice) 입니다.
