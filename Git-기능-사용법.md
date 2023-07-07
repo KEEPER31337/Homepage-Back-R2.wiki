@@ -132,7 +132,7 @@ git push
 
 ---
 
-### 커밋 취소하기
+## 커밋 취소하기
 
 ```
 git reset HEAD~1
