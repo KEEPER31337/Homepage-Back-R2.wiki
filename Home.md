@@ -9,7 +9,7 @@ Welcome to the Homepage-Back-R2 wiki!
 - 프로젝트 진행 방식
 - 홈페이지 도메인
 - 개발자 가이드
-- 개발 컨벤션
+- [Commit Message Convention](https://github.com/KEEPER31337/Homepage-Back-R2/wiki/Commit-Message-Convention)
 - [API 문서](http://13.209.6.87:8081/docs/keeper.html)
 
 ## 📝 기술 문서
