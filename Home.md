@@ -14,6 +14,7 @@ Welcome to the Homepage-Back-R2 wiki!
 
 ## 📝 기술 문서
 
+- [Git & Github]
 - [Java](https://github.com/KEEPER31337/Homepage-Back-R2/wiki/Java)
 - Spring
 - Spring Boot
