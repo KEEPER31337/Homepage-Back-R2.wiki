@@ -35,7 +35,7 @@ github에 있는 project 기능은 프로젝트를 진행할 때 편리하게 �
      - Approved by reviewer : PR이 최소 필수 approving review를 받으면 자동으로 이 Column으로 이동하겠다는 말입니다. Pending approval by reviewer가 활성화 된 경우 권장한다고 합니다.
     - Pending approval by reviewer : 리뷰어가 requests changes를 하거나, 필요한 최소 승인 리뷰 수를 충족하지 못할 때 자동으로 이 Column으로 이동하겠다는 말입니다. Approved by reviewer 설정이 활성화 된 경우 권장된다고 합니다.
 
-### 카드 등록하기
+## 카드 등록하기
 
 두 가지 방법으로 카드를 등록할 수 있습니다.
 
@@ -105,7 +105,7 @@ Issue를 생성하면 아래와 같은 페이지가 등장합니다.
 
 Write 우측 Preview로 어떤 식으로 만들어지는 지 확인이 가능합니다.
 
-### issue close 하기
+## issue close 하기
 
 <img src = "https://github.com/KEEPER31337/Homepage-Back-R2/assets/92802207/66ddeb9e-46ad-412c-b391-69270bf3bb0c" width="50%" height="50%">
 
