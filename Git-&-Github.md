@@ -1,5 +1,5 @@
 # Git
-- Git 기능 사용법
+- [Git 기능 사용법](https://github.com/KEEPER31337/Homepage-Back-R2/wiki/Git-%EA%B8%B0%EB%8A%A5-%EC%82%AC%EC%9A%A9%EB%B2%95)
 
 # Github
 - [Github 기능 사용법](https://github.com/KEEPER31337/Homepage-Back-R2/wiki/Github-%EA%B8%B0%EB%8A%A5-%EC%82%AC%EC%9A%A9%EB%B2%95)
