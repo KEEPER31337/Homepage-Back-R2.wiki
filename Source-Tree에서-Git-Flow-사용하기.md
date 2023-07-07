@@ -53,7 +53,7 @@
     
 4. 기능 마무리를 할 수 있지만, 저희 프로젝트에서 기능 마무리는 local에서 하지 않습니다.
 
-- [feature 기능 마무리를 local에서 하지 않아야 하는 이유](https://github.com/KEEPER31337/Homepage-Back-R2/wiki/feature-%EA%B8%B0%EB%8A%A5-%EB%A7%88%EB%AC%B4%EB%A6%AC%EB%A5%BC-local%EC%97%90%EC%84%9C-%ED%95%98%EC%A7%80-%EC%95%8A%EC%95%84%EC%95%BC-%ED%95%98%EB%8A%94-%EC%9D%B4%EC%9C%A0) 참고해주세요.
+- [feature 기능 마무리를 local에서 하지 않기](https://github.com/KEEPER31337/Homepage-Back-R2/wiki/feature-%EA%B8%B0%EB%8A%A5-%EB%A7%88%EB%AC%B4%EB%A6%AC%EB%A5%BC-local%EC%97%90%EC%84%9C-%ED%95%98%EC%A7%80-%EC%95%8A%EA%B8%B0) 참고해주세요.
 
 5. 따라서 그 다음 절차로 개발이 끝난 feature branch를 push 합니다.
 
