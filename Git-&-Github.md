@@ -5,7 +5,7 @@
 - Github 기능 사용법
 
 # Git Flow
-- Git Flow 이론
+- [Git Flow 이론](https://github.com/KEEPER31337/Homepage-Back-R2/wiki/Git-Flow-%EC%9D%B4%EB%A1%A0)
 - Source Tree에서 Git Flow 사용하기
 
 # 개발 시 주의사항
