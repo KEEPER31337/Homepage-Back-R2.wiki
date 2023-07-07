@@ -20,4 +20,4 @@
 </div>
 </details>
 
-따라서, 레포지토리를 `fork`하지 않고 `Organization Repository`를 바로 `clone` 받아서 쓰는 방법을 채택하고 있습니다.
+따라서, **레포지토리를 `fork`하지 않고 `Organization Repository`를 바로 `clone` 받아서 쓰는 방법을 채택하고 있습니다.**
