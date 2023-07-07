@@ -9,5 +9,5 @@
 - Source Tree에서 Git Flow 사용하기
 
 # 개발 시 주의사항
-- Fork 해서 개인 레포지토리에서 Pull Request하지 않기
+- [Fork 해서 개인 레포지토리에서 Pull Request하지 않기](https://github.com/KEEPER31337/Homepage-Back-R2/wiki/Fork-%ED%95%B4%EC%84%9C-%EA%B0%9C%EC%9D%B8-%EB%A0%88%ED%8F%AC%EC%A7%80%ED%86%A0%EB%A6%AC%EC%97%90%EC%84%9C-Pull-Request%ED%95%98%EC%A7%80-%EC%95%8A%EA%B8%B0)
 - [hotfix & release는 local에서 마무리하기](https://github.com/KEEPER31337/Homepage-Back-R2/wiki/hotfix-&-release%EB%8A%94-local%EC%97%90%EC%84%9C-%EB%A7%88%EB%AC%B4%EB%A6%AC%ED%95%98%EA%B8%B0)
