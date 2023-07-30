@@ -11,6 +11,7 @@ Welcome to the Homepage-Back-R2 wiki!
 - 개발자 가이드
 - [Commit Message Convention](https://github.com/KEEPER31337/Homepage-Back-R2/wiki/Commit-Message-Convention)
 - [API 문서](http://13.209.6.87:8081/docs/keeper.html)
+- [IntelliJ Code Snippet](https://github.com/KEEPER31337/Homepage-Back-R2/wiki/IntelliJ-Code-Snippet)
 
 ## 📝 기술 문서
 
