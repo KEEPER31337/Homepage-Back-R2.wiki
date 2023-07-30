@@ -20,6 +20,7 @@ Welcome to the Homepage-Back-R2 wiki!
 - Spring
 - Spring Boot
 - JPA
+- Redis
 
 ## 💬 협업
 
