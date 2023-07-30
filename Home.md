@@ -21,6 +21,7 @@ Welcome to the Homepage-Back-R2 wiki!
 - Spring Boot
 - JPA
 - Redis
+- MySQL
 
 ## 💬 협업
 
