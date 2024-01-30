@@ -11,9 +11,3 @@
 - test: 테스트 코드 추가, 수정
 
 - chore: 빌드 업무 수정, 패키지 매니저 수정
-
----
-
-더 완벽하게 Commit Message를 작성하고 싶다면 아래 링크를 참고하시길 바랍니다.
-
-https://doublesprogramming.tistory.com/256
