@@ -3,7 +3,7 @@ Welcome to the Homepage-Back-R2 wiki!
 # 🌐 Keeper Homepage Renewal 2
 
 - [초기 환경 설정](https://github.com/KEEPER31337/Homepage-Back-R2/wiki/%EC%B4%88%EA%B8%B0-%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95)
-- Restful API 규약
+- Restful API 규칙
 - 코드 컨벤션
 - 테스트 전략과 테스트 범위
 - 코드 리뷰 규칙
